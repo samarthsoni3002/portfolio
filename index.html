@@ -1,25 +1,804 @@
-<div class="role">
-  <div class="role-meta">Freelance · AI/ML Engineering</div>
-  <div>
-    <h3>Freelance AI/ML Engineer</h3>
-    <div class="org">Independent · Selected engagements</div>
 
-    <p>
-      Built AI/ML applications, automation workflows, and backend solutions
-      for clients across different projects. Worked on model integration,
-      data processing, application development, and end-to-end delivery.
-    </p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samarth Soni — Applied AI / ML engineer building reliable AI systems, generative models, and production automation." />
+  <title>Samarth Soni — Applied AI / ML Engineer</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --paper: #fbfaf7;
+      --ink: #171816;
+      --muted: #666860;
+      --line: #d8d4ca;
+      --accent: #2458b8;
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-    <div class="feature-list" style="margin-top:18px;">
-      <div>
-        <strong>Company / Client 1:</strong> Brief description of your work and contribution.
-      </div>
-      <div>
-        <strong>Company / Client 2:</strong> Brief description of your work and contribution.
-      </div>
-      <div>
-        <strong>The Outsource Pro:</strong> Brief description of your work and contribution.
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(244, 241, 234, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(23,24,22,.09);
+    }
+
+    .nav-inner {
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 760;
+      letter-spacing: -0.025em;
+      font-size: 16px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--ink); }
+
+    .nav-cta {
+      padding: 9px 13px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      color: var(--ink) !important;
+    }
+
+    .hero {
+      max-width: 980px;
+      padding: 112px 0 92px;
+    }
+
+    .overline {
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 760;
+      margin-bottom: 20px;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(50px, 7.2vw, 88px);
+      line-height: .98;
+      letter-spacing: -0.05em;
+      margin-bottom: 26px;
+      max-width: 980px;
+    }
+
+    .hero-copy {
+      color: #4d504a;
+      font-size: clamp(18px, 2vw, 22px);
+      max-width: 820px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 15px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-weight: 680;
+      font-size: 14px;
+      background: var(--paper);
+      transition: transform .15s ease, border-color .15s ease, background .15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: #aaa69c;
+    }
+
+    .btn.primary {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .credibility {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,255,255,.28);
+    }
+
+    .cred-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .cred-item {
+      padding: 22px 20px;
+      border-right: 1px solid var(--line);
+    }
+
+    .cred-item:first-child { padding-left: 0; }
+    .cred-item:last-child { border-right: 0; }
+
+    .cred-item strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    .cred-item span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 40px;
+      margin-bottom: 36px;
+      align-items: start;
+    }
+
+    .kicker {
+      font-size: 12px;
+      font-weight: 760;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding-top: 7px;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(34px, 4vw, 52px);
+      line-height: 1.07;
+      letter-spacing: -0.035em;
+      margin-bottom: 14px;
+    }
+
+    .section-copy {
+      color: var(--muted);
+      max-width: 730px;
+      font-size: 16px;
+    }
+
+    .featured {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .featured-media {
+      background: #eef1f6;
+      border-bottom: 1px solid var(--line);
+      padding: 20px;
+    }
+
+    .featured-media img {
+      width: 100%;
+      border: 1px solid #d7dbe3;
+      border-radius: 11px;
+      box-shadow: 0 12px 35px rgba(18,27,45,.10);
+    }
+
+    .featured-body {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 50px;
+      padding: 30px;
+    }
+
+    .project-type {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .11em;
+      font-size: 11px;
+      font-weight: 760;
+      margin-bottom: 10px;
+    }
+
+    .featured h3,
+    .project h3 {
+      font-size: 25px;
+      letter-spacing: -.03em;
+      margin-bottom: 10px;
+    }
+
+    .featured p,
+    .project p {
+      color: var(--muted);
+      margin-bottom: 19px;
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .feature-list div {
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .feature-list strong { color: var(--ink); }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tag {
+      font-size: 12px;
+      border: 1px solid var(--line);
+      background: #f7f5ef;
+      padding: 5px 9px;
+      border-radius: 999px;
+      color: #4e504b;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .project {
+      min-height: 290px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 23px;
+      background: rgba(255,255,255,.27);
+      display: flex;
+      flex-direction: column;
+      transition: transform .15s ease, background .15s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-2px);
+      background: rgba(255,255,255,.55);
+    }
+
+    .project .tags { margin-top: auto; }
+
+    .experience { display: grid; }
+
+    .role {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: 44px;
+      padding: 30px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .role:first-child { border-top: 0; }
+    .role-meta { color: var(--muted); font-size: 13px; padding-top: 4px; }
+    .role h3 { margin-bottom: 3px; font-size: 21px; }
+
+    .org {
+      color: var(--accent);
+      font-weight: 650;
+      margin-bottom: 10px;
+    }
+
+    .role p {
+      color: var(--muted);
+      max-width: 800px;
+      margin-bottom: 0;
+    }
+
+    .company-entry {
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .company-entry:first-of-type {
+      margin-top: 22px;
+    }
+
+    .company-entry h4 {
+      font-size: 17px;
+      margin: 0 0 2px;
+      letter-spacing: -.015em;
+    }
+
+    .company-meta {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 650;
+      margin-bottom: 8px;
+    }
+
+    .company-entry p {
+      color: var(--muted);
+      max-width: 800px;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stack-card {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255,255,255,.30);
+    }
+
+    .stack-card h3 {
+      font-size: 16px;
+      margin-bottom: 7px;
+    }
+
+    .stack-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    .contact {
+      border-bottom: 0;
+      text-align: center;
+      padding: 95px 0 110px;
+    }
+
+    .contact h2 {
+      max-width: 820px;
+      margin: 0 auto 16px;
+    }
+
+    .contact p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 35px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .cred-grid { grid-template-columns: repeat(2, 1fr); }
+      .cred-item:nth-child(2) { border-right: 0; }
+      .cred-item:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .featured-body { grid-template-columns: 1fr; }
+      .projects { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 650px) {
+      .wrap { width: min(calc(100% - 28px), var(--max)); }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero { padding: 78px 0 62px; }
+      .section-head { grid-template-columns: 1fr; gap: 8px; }
+      .cred-grid, .projects, .stack-grid { grid-template-columns: 1fr; }
+      .cred-item {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding-left: 0;
+      }
+      .cred-item:last-child { border-bottom: 0; }
+      .role { grid-template-columns: 1fr; gap: 7px; }
+      .featured-body { padding: 22px; }
+      section { padding: 68px 0; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Samarth Soni</a>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="https://github.com/samarthsoni3002" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="Samarth_Soni_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        <a class="nav-cta" href="mailto:samarthsoni3002@gmail.com">Contact</a>
       </div>
     </div>
-  </div>
-</div>
+  </nav>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="overline">Applied AI / Machine Learning Engineer</div>
+      <h1>I build AI systems that hold up outside the demo.</h1>
+      <p class="hero-copy">
+        I work across generative-model research, production AI systems, and applied AI products.
+        My focus is turning model capability into reliable software: measurable behavior,
+        explicit failure handling, and human control where it matters.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#work">Selected work</a>
+        <a class="btn" href="https://github.com/samarthsoni3002" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="btn" href="Samarth_Soni_Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+        <a class="btn" href="mailto:samarthsoni3002@gmail.com">samarthsoni3002@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="credibility">
+      <div class="wrap cred-grid">
+        <div class="cred-item">
+          <strong>Generative modeling research</strong>
+          <span>Q-Lab · UC San Diego</span>
+        </div>
+        <div class="cred-item">
+          <strong>Production AI systems</strong>
+          <span>Document automation · Control Loop</span>
+        </div>
+        <div class="cred-item">
+          <strong>4 research publications</strong>
+          <span>Machine learning & applied AI</span>
+        </div>
+        <div class="cred-item">
+          <strong>Python · PyTorch · FastAPI</strong>
+          <span>Research through deployment</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Selected work</div>
+          <div>
+            <h2>Systems, experiments, and products.</h2>
+            <p class="section-copy">
+              A small set of projects chosen for depth: production reliability, model implementation,
+              evaluation, automation, and end-to-end product delivery.
+            </p>
+          </div>
+        </div>
+
+        <article class="featured">
+          <div class="featured-media">
+            <img src="assets/leaddesk-overview.png" alt="LeadDesk dashboard showing inbound leads, qualification and pipeline status" />
+          </div>
+          <div class="featured-body">
+            <div>
+              <div class="project-type">Applied AI · Product</div>
+              <h3>LeadDesk — AI-powered inbound lead operations</h3>
+              <p>
+                Built an end-to-end system that turns unstructured customer inquiries into structured,
+                reviewable opportunities. Gemini handles language understanding and contextual drafting;
+                deterministic application logic handles qualification, budget thresholds, ownership,
+                duplicate handling, and approval state.
+              </p>
+              <div class="tags">
+                <span class="tag">Gemini</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Structured outputs</span>
+                <span class="tag">Human-in-the-loop</span>
+              </div>
+              <div class="hero-actions" style="margin-top:20px;">
+                <a class="btn primary" href="https://github.com/samarthsoni3002/lead_desk" target="_blank" rel="noreferrer">View repository ↗</a>
+              </div>
+            </div>
+            <div id="leaddesk-notes" class="feature-list">
+              <div><strong>Problem:</strong> incoming leads are manually read, qualified, routed, and followed up.</div>
+              <div><strong>AI:</strong> extraction, service classification, clarification questions, and reply drafting.</div>
+              <div><strong>Deterministic logic:</strong> evidence validation, qualification, budget rules, ownership, approvals.</div>
+              <div><strong>Safety:</strong> prompt-injection resistance, grounded evidence, unsupported-service safeguards.</div>
+              <div><strong>Workflow:</strong> receive → understand → qualify → route → respond → follow up.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="featured">
+          <div class="featured-media">
+            <img src="assets/taskpilot-extraction.png" alt="TaskPilot extracting actionable tasks from a business message and automatically syncing them to Notion" />
+          </div>
+          <div class="featured-body">
+            <div>
+              <div class="project-type">AI Automation · Product</div>
+              <h3>TaskPilot — Message-to-Notion task automation</h3>
+              <p>
+                Built a lightweight automation workflow that converts unstructured emails, meeting notes,
+                Slack messages, and client requests into structured action items, persists them locally,
+                and automatically syncs new tasks into a configured Notion database.
+              </p>
+              <div class="tags">
+                <span class="tag">Qwen</span>
+                <span class="tag">Hugging Face</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Notion API</span>
+                <span class="tag">Pydantic</span>
+                <span class="tag">Structured extraction</span>
+              </div>
+              <div class="hero-actions" style="margin-top:20px;">
+                <a class="btn primary" href="https://github.com/samarthsoni3002/task_pilot" target="_blank" rel="noreferrer">View repository ↗</a>
+              </div>
+            </div>
+            <div id="taskpilot-notes" class="feature-list">
+              <div><strong>Problem:</strong> actionable work gets buried inside everyday business communication.</div>
+              <div><strong>AI:</strong> extracts tasks, assignees, deadlines, priority, and category from unstructured text.</div>
+              <div><strong>Reliability:</strong> validates model output before persistence and downstream synchronization.</div>
+              <div><strong>Date safety:</strong> exact dates sync to Notion; vague deadlines are preserved instead of guessed.</div>
+              <div><strong>Workflow:</strong> paste message → extract → validate → persist → automatically sync to Notion.</div>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project-type">Production AI · Private work</div>
+            <h3>Automated AI Mailroom</h3>
+            <p>
+              Built a production document-processing system from the ground up at Control Loop, processing
+              roughly 10,000 documents per month with model-driven extraction, validation, human verification,
+              structured logging, idempotency, and failure handling.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">AWS</span>
+              <span class="tag">LLM workflows</span>
+              <span class="tag">Human verification</span>
+            </div>
+          </article>
+
+          <a class="project" href="https://github.com/samarthsoni3002/LR1_MeanFlow" target="_blank" rel="noreferrer">
+            <div class="project-type">Generative modeling · Research</div>
+            <h3>MeanFlow Generative Modeling</h3>
+            <p>
+              PyTorch work on one-step image generation, including Jacobian-vector-product targets,
+              conditional modeling, mixed-precision training, checkpointing, and controlled experiments.
+            </p>
+            <div class="tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">MeanFlow</span>
+              <span class="tag">JVP</span>
+              <span class="tag">Distributed training</span>
+            </div>
+          </a>
+
+          <a class="project" href="https://github.com/samarthsoni3002/nlp-from-scratch" target="_blank" rel="noreferrer">
+            <div class="project-type">Deep learning · Foundations</div>
+            <h3>NLP From Scratch</h3>
+            <p>
+              Learning-first implementations of embeddings, recurrent networks, sequence-to-sequence models,
+              attention, and Transformer-style architectures with explicit PyTorch training logic.
+            </p>
+            <div class="tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Transformers</span>
+              <span class="tag">Seq2Seq</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Experience</div>
+          <div>
+            <h2>Research depth, production instincts.</h2>
+            <p class="section-copy">
+              My experience spans production AI engineering, generative-model research,
+              applied machine learning, and software development across multiple organizations.
+            </p>
+          </div>
+        </div>
+
+        <div class="experience">
+
+          <!-- Freelance umbrella -->
+          <div class="role">
+            <div class="role-meta">Independent work<br />Jun 2025 – Sep 2026</div>
+            <div>
+              <h3>Freelance AI/ML Engineer</h3>
+              <div class="org">Independent · Selected engagements</div>
+              <p>
+                Worked across AI/ML engineering, research implementation, and applied AI development.
+                Projects included production document automation, generative-model training,
+                medical-imaging research, and AI-powered application development.
+              </p>
+
+              <div class="company-entry">
+                <h4>Control Loop</h4>
+                <div class="company-meta">Software Engineer — AI Systems</div>
+                <p>
+                  Built the company's first production AI-powered mailroom and document-processing
+                  system from scratch, handling approximately 10,000 documents per month.
+                  Worked across Python, Django, AWS, LLM-based extraction, validation pipelines,
+                  human-in-the-loop quality evaluation, monitoring, and failure handling.
+                </p>
+              </div>
+
+              <div class="company-entry">
+                <h4>Q-Lab · UC San Diego</h4>
+                <div class="company-meta">Research Collaborator</div>
+                <p>
+                  Worked on generative-modeling research and PyTorch training pipelines for
+                  ImageNet-scale experiments. Contributions included MeanFlow-style modeling,
+                  frozen VAE latents, distributed GPU training, mixed precision, EMA,
+                  checkpointing, and Jacobian-vector-product-based objectives.
+                </p>
+              </div>
+
+              <div class="company-entry">
+                <h4>Jaypee Institute of Information Technology</h4>
+                <div class="company-meta">Research & Applied Machine Learning</div>
+                <p>
+                  Worked on medical-imaging research involving oral cancer classification
+                  and dementia detection from MRI data. Research involved image-texture
+                  feature extraction, classification pipelines, and optimization techniques.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Internships -->
+          <div class="role">
+            <div class="role-meta">Internship experience<br />2024 – 2025</div>
+            <div>
+              <h3>Earlier Internships</h3>
+              <div class="org">AI/ML Engineering · Software Development</div>
+
+              <div class="company-entry">
+                <h4>The Zen India</h4>
+                <div class="company-meta">AI Engineer Intern · Jan 2025 – May 2025</div>
+                <p>
+                  Worked on speech and language technology, including Bhashini-based
+                  speech-to-text and translation workflows, with a focus on integrating
+                  language AI capabilities into practical applications.
+                </p>
+              </div>
+
+              <div class="company-entry">
+                <h4>Bobble AI</h4>
+                <div class="company-meta">AI Intern · Jul 2024 – Sep 2024</div>
+                <p>
+                  Worked on Hinglish natural language processing and language-data quality,
+                  supporting improvements to multilingual text processing and data workflows.
+                </p>
+              </div>
+
+              <div class="company-entry">
+                <h4>The Outsource Pro</h4>
+                <div class="company-meta">IT Intern · Jun 2024 – Sep 2024</div>
+                <p>
+                  Contributed to web application development using React and Python,
+                  gaining experience with software development workflows, CI/CD,
+                  and DevOps practices.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="role">
+            <div class="role-meta">Education</div>
+            <div>
+              <h3>B.Tech — Computer Science & Artificial Intelligence</h3>
+              <div class="org">Jaypee Institute of Information Technology</div>
+              <p>
+                Graduated with an 8.7/10 CGPA and authored four research publications
+                across machine learning and applied AI.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Technical stack</div>
+          <div>
+            <h2>The tools are secondary. The system behavior is the point.</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>Machine Learning</h3>
+            <p>Python, PyTorch, scikit-learn, deep learning, generative modeling, NLP, computer vision, evaluation.</p>
+          </div>
+          <div class="stack-card">
+            <h3>Applied AI</h3>
+            <p>Large language model workflows, structured outputs, retrieval, prompt design, human approval, evaluation, agents.</p>
+          </div>
+          <div class="stack-card">
+            <h3>Engineering</h3>
+            <p>FastAPI, Flask, React, TypeScript, AWS, APIs, SQLite, Git, distributed training, mixed precision, model serving.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="wrap">
+        <div class="kicker" style="margin-bottom:15px;">Contact</div>
+        <h2>Looking for someone who can move between the model and the product?</h2>
+        <p>
+          I’m open to applied AI / ML engineering roles, research engineering work, and selective freelance projects
+          where I can own a meaningful technical problem end to end.
+        </p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn primary" href="mailto:samarthsoni3002@gmail.com">Email me</a>
+          <a class="btn" href="Samarth_Soni_Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+          <a class="btn" href="https://github.com/samarthsoni3002" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> Samarth Soni</span>
+      <span>Applied AI · Machine Learning · Research Engineering</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
